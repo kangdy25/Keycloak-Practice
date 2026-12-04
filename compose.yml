@@ -1,0 +1,22 @@
+name: keycloak-practice
+
+services:
+  keycloak:
+    image: quay.io/keycloak/keycloak:26.6.0
+    container_name: keycloak-practice
+    restart: unless-stopped
+    command: start-dev
+
+    ports:
+      - "127.0.0.1:8081:8080"
+
+    environment:
+      TZ: Asia/Seoul
+      KC_BOOTSTRAP_ADMIN_USERNAME: ${KEYCLOAK_ADMIN}
+      KC_BOOTSTRAP_ADMIN_PASSWORD: ${KEYCLOAK_ADMIN_PASSWORD}
+
+    volumes:
+      - keycloak_data:/opt/keycloak/data
+
+volumes:
+  keycloak_data:
