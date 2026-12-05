@@ -8,6 +8,9 @@ importers:
 
   .:
     dependencies:
+      keycloak-js:
+        specifier: ^26.2.5
+        version: 26.2.5
       vue:
         specifier: ^3.5.42
         version: 3.5.47(typescript@6.0.3)
@@ -844,6 +847,9 @@ packages:
     resolution: {integrity: sha512-XmOWe7eyHYH14cLdVPoyg+GOH3rYX++KpzrylJwSW98t3Nk+U8XOl8FWKOgwtzdb8lXGf6zYwDUzeHMWfxasyg==}
     engines: {node: '>=6'}
     hasBin: true
+
+  keycloak-js@26.2.5:
+    resolution: {integrity: sha512-iTR3hmYXlGZbBTskgr2PrGIfIzLrts8nwja2+D1gW6Q/S83C487rhM+WvPV9dxqXv81N0QwNG9BJAM60eDQ1Yw==}
 
   kolorist@1.8.0:
     resolution: {integrity: sha512-Y+60/zizpJ3HRH8DCss+q95yr6145JXZo46OTpFvDZWLfRCE4qChOyk1b26nMaNpfHHgxagk9dXT5OP0Tfe+dQ==}
@@ -2249,6 +2255,8 @@ snapshots:
   json-parse-even-better-errors@6.0.0: {}
 
   json5@2.2.3: {}
+
+  keycloak-js@26.2.5: {}
 
   kolorist@1.8.0: {}
 
